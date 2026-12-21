@@ -1,0 +1,78 @@
+SWITCH CASE--
+syntax: 
+case variablename in
+ value1} statement1 
+ break or ;;
+ value2} statement2
+  break or ;;
+
+ value3} statement3
+  break or ;;
+
+ * or default} statement4
+  break or ;;
+esac
+
+if the value is integer then 1},2}
+if the value is string then 'monday'}
+  
+  
+SCRIPT1:
+#write a script to print the given values if the value is 1 then print it as one , value is 2 then print it as two, if the value is 3 then print as three for other then these 3 print invalid value
+#!/bin/bash
+read -p "enter the value : " num
+case $num in 
+        1) echo "value is one"
+                ;;
+                2) echo "value is two"
+                        ;;
+                3) echo "value is three"
+                        ;;
+                *) echo "invalid value"
+esac
+ 
+ 
+SCRIPT2:
+#write a sript to perform simple calculator + for addtion, - for  substraction, * for multiplication, / for division
+
+#!/bin/bash
+read -p "enter the value1 : " num1
+read -p "eneter the value2 : " num2
+read -p "enter the operator (+,-,*,%,/) : " op
+case $op in
+        '+') result=`expr $num1 + $num2`
+                echo "additon is $result"
+                ;;
+        *) echo "invalid option"
+                ;;
+esac
+in above script practice for substraction,division,multiplication as well
+
+SCRIPT3: arrayelements #write a scrip to read and display elements of an array
+#!/bin/bash
+
+read -p "enter the no of elements : " num
+echo "enter the array elements : " 
+for (( i=0; i<num; i++ ))
+        do 
+                read a[$i]
+        done
+        echo "array elements are :"
+        for (( i=0; i<num; i++ ))
+        do
+                echo "${a[$i]}"
+        done
+		
+		
+  ASSIGNMENT1: write a script to perform the task based on the day of the week
+
+  monday - create a directory
+  tuesday - create a file
+  wenesday - copy the created file into created folder
+  thursday - search for specific file
+  friday - remove file and directory whcih was created
+  sat, sunday- display no task
+  
+  
+  ASSIGNMENT2: write a script to find largets in an array
+  ASSIGNMENT3: write a script to sort the elements in assending order in an array
